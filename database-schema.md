@@ -6,3 +6,32 @@
 | `email`           | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
+
+`journals`
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| `id`           | bigint    | not null, primary key |
+| `journal_name` | string    | not null              |
+| `journal_html` | string    | not null              |
+| `journal_css`  | string    | not null              |
+
+`user journals`
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| `id`          | bigint    | not null, primary key |
+| `user_id`     | bigint    | not null              |
+| `journal_id`  | bigint    | not null              |
+| `favorite`    | boolean   | not null              |
+
+`teams`
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| `id`          | bigint    | not null, primary key |
+| `team_name`   | string    | not null              |
+| `user_id`     | bigint    | not null              |
+
+`team journals`
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| `id`          | bigint    | not null, primary key |
+| `journal_id`  | bigint    | not null              |
