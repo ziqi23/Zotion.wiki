@@ -12,6 +12,7 @@
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | `id`           | bigint    | not null, primary key |
+| `journal_icon` | string    | not null              |
 | `journal_name` | string    | not null              |
 | `journal_html` | string    | not null              |
 | `journal_css`  | string    | not null              |
