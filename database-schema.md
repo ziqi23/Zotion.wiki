@@ -14,6 +14,7 @@
 | `id`           | bigint    | not null, primary key |
 | `journal_icon` | string    | not null              |
 | `journal_name` | string    | not null              |
+| `created_at`   | string    | not null              |
 
 
 `pages`
@@ -55,3 +56,4 @@
 |---------------|-----------|-----------------------|
 | `id`          | bigint    | not null, primary key |
 | `journal_id`  | bigint    | not null              |
+| `team_id`     | bigint    | not null              |
