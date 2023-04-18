@@ -15,6 +15,7 @@
 | `journal_icon` | string    | not null              |
 | `journal_name` | string    | not null              |
 | `created_at`   | string    | not null              |
+| `updated_at`   | string    | not null              |
 
 
 `pages`
