@@ -14,8 +14,23 @@
 | `id`           | bigint    | not null, primary key |
 | `journal_icon` | string    | not null              |
 | `journal_name` | string    | not null              |
-| `journal_html` | string    | not null              |
-| `journal_css`  | string    | not null              |
+
+
+`pages`
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| `id`           | bigint    | not null, primary key |
+| `journal_id`   | bigint    | not null              |
+| `html_content` | string    | not null              |
+| `css_content`  | string    | not null              |
+
+
+`journal pages`
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| `id`           | bigint    | not null, primary key |
+| `journal_id`   | bigint    | not null              |
+| `page_id`      | string    | not null              |
 
 
 `user journals`
