@@ -10,7 +10,7 @@
 
 - `journals`
   - `GET /api/journals` - retrieves journals for the user currently logged in as well as references to `pages` contained within each journal
-  - `GET /api/journals/:id - retrieves specific journal by id
+  - `GET /api/journals/:id` - retrieves specific journal by id
   - `POST /api/journals` - creates a new journal
   - `PATCH /api/chirps/:id` - updates an attribute within an existing journal
   - `DELETE /api/chirps/:id` - deletes an existing journal
