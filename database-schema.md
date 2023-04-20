@@ -16,7 +16,7 @@
 | `journal_name`   | string    | not null                       |
 | `user_id`        | bigint    | not null, foreign key, indexed |
 | `favorite`       | boolean   | not null                       |
-| `belongs_to_team`| bigint    | foreign key, indexed           | (Empty if journal belongs to a user)
+| `belongs_to_team`| bigint    | foreign key, indexed           | Empty if journal belongs to a user
 | `created_at`     | string    | not null                       |
 | `updated_at`     | string    | not null                       |
 
