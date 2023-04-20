@@ -26,7 +26,7 @@
   - `POST /api/comments` - creates a new journal
   - `DELETE /api/comments/:id` - deletes an existing comment
 
-- `comments`
+- `teams`
   - `GET /api/teams/:user_id` - gets all teams relevant to a particular user
   - `POST /api/teams` - creates a new team
   - `DELETE /api/teams/:id` - deletes an existing team
