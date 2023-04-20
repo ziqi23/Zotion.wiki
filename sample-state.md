@@ -22,51 +22,43 @@
         id:1,
         journalIcon: "book",
         journalName: "task list",
-        journalHtml: "[FILTERED]",
-        journalCss: "[FILTERED]"    
+        userId: 1,
+        favorite: false,
+        createdAt: YYMMDD,
+        updatedAt: YYMMDD
       },
       2: {
         id:2,
         journalIcon: "calendar",
         journalName: "Upcoming Events",
-        journalHtml: "[FILTERED]",
-        journalCss: "[FILTERED]"    
+        userId: 2,
+        favorite: true,
+        belongsToTeam: 1,
+        createdAt: YYMMDD,
+        updatedAt: YYMMDD 
       }
     },
     pages: {
       1: {
         id:1,
         journalId: 1,
-        htmlContent: "[FILTERED]",
-        cssContent: "[FILTERED]"
+        htmlContent: "[FILTERED]"
       },
       2: {
         id:2,
         journalId: 1,
-        htmlContent: "[FILTERED]",
-        cssContent: "[FILTERED]"
+        htmlContent: "[FILTERED]"
       },
       3: {
         id:3,
         journalId: 1,
-        htmlContent: "[FILTERED]",
-        cssContent: "[FILTERED]"
+        htmlContent: "[FILTERED]"
       }
     },
-    userJournals: {
-      1: {
-        id: 1, 
-        userId: 1,
-        journalId: 1,
-        favorite: false
-      },
-      2: {
-        id: 2, 
-        userId: 1,
-        journalId: 2,
-        favorite: true
+    teams: {
+        1: { name: "XYZ Company" },
+        2: { name: "ABC Group" }
       }
-    }
   },
   session: { currentUserId: 1 }
 }
