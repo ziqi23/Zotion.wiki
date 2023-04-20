@@ -45,3 +45,18 @@ Note: `belongs_to_team` may be empty if journal belongs to a user
 | `team_id`     | bigint    | not null, foreign key, indexed |
 | `user_id`     | bigint    | not null, foreign key, indexed |
 
+
+`comments`
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | bigint    | not null, primary key          |
+| `creater_id`  | bigint    | not null, foreign key, indexed |
+| `body`        | string    | not null                       |
+
+
+`user comments`
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | bigint    | not null, primary key          |
+| `comment_id`  | bigint    | not null, foreign key, indexed |
+| `receiver_id` | bigint    | not null, foreign key, indexed |
