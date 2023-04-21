@@ -5,11 +5,11 @@
   - Option to log in as demo user without signing up.
 
 + Feature 2: Notion journals and pages (CRUD)
-  - Users can create private journals that can be viewed and modified only by the user.
-  - Journals are composed of one or more pages, when the HTML content cannot fit within one page, a new page is created.
-  - New journals are defaulted to the standard layout including an image, header, and brief summary.
-  - Journals can be tagged as favorite. Favorite journals will show up separately in the side panel and be displayed prior to regular journals.
-  - Upon login, the journal last viewed by the user will automatically be presented.
+  - Users can create pages or journals that can be viewed and modified only by the user.
+  - Journals are composed of one or more pages.
+  - New pages are defaulted to the standard layout including an image, header, and brief summary.
+  - Pages and journals can be tagged as favorite. Favorite journals will show up separately in the side panel and be displayed prior to regular journals.
+  - Upon login, the page or journal last viewed by the user will automatically be presented.
 
 + Feature 3: Notion Teamspaces (CRUD)
   - User can join teamspaces and collaboratively work with friends and colleagues on the same journals shared within the team.
