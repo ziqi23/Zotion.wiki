@@ -8,27 +8,20 @@
 | `session_token`   | string    | not null, indexed, unique |
 
 
-`journals`
-| column name      | data type | details                        |
-|------------------|-----------|--------------------------------|
-| `id`             | bigint    | not null, primary key          |
-| `journal_icon`   | string    | not null                       |
-| `journal_name`   | string    | not null                       |
-| `user_id`        | bigint    | not null, foreign key, indexed |
-| `favorite`       | boolean   | not null                       |
-| `belongs_to_team`| bigint    | foreign key, indexed           | 
-| `created_at`     | string    | not null                       |
-| `updated_at`     | string    | not null                       |
+`pages`
+| column name      | data type | details                       |
+|------------------|-----------|-------------------------------|
+| `id`             | bigint    | not null, primary key         |
+| `page_icon`      | string    | not null                      |
+| `page_name`      | string    | not null                      |
+| `journal_id`     | bigint    | foreign key, indexed          |
+| `html_content`   | string    | not null                      |
+| `favorite`       | boolean   | not null                      |
+| `belongs_to_team`| bigint    | foreign key, indexed          |
+| `created_at`     | string    | not null                      |
+| `updated_at`     | string    | not null                      |
 
 Note: `belongs_to_team` may be empty if journal belongs to a user
-
-
-`pages`
-| column name    | data type | details                       |
-|----------------|-----------|-------------------------------|
-| `id`           | bigint    | not null, primary key         |
-| `journal_id`   | bigint    | not null, foreign key, indexed|
-| `html_content` | string    | not null                      |
 
 
 `teams`
