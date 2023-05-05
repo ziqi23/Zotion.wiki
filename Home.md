@@ -1,6 +1,6 @@
 Welcome to the FS-Project wiki! 
 
-Check out the live version [here](https://www.merriam-webster.com/dictionary/placeholder)!
+Check out the live version [here](https://notion-aa-clone.herokuapp.com/)!
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
